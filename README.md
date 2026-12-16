@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/connected-cayley-density-abelian). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Closed Formula for Connected Intersection Density of $(C_{p^u} \times C_{p^v}) \times C_{q^a}$ (`arXiv:2611.26732`)
 
 Complete analytic resolution of the **Open Problem** (Section 7) of *Connected Cayley Approximation of Power Graphs of Finite Groups* ([arXiv:2611.26732](https://arxiv.org/abs/2611.26732), November 2026).
